@@ -1,4 +1,4 @@
-👋 Hi there! I'm Raunak Raniyar
+👋 Hi there! I'm Raunak Rauniyar
 
 Welcome to my corner of the web! I'm a passionate developer who loves building innovative projects, solving complex problems, and learning new things every day. 🚀
 
